@@ -72,7 +72,7 @@ spec:
     hostname: staging.sciety.org
     images:
       frontend:
-        tag: a0e1069384d9d42d522e3a21377caa64285c83f1
+        tag: c32af39ad2456ac363bb8fc521bf0eee9e1244b2
   postRenderers:
     - kustomize:
         patches:
