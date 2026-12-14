@@ -6,7 +6,6 @@ resources:
   - "./sciety-namespace.yaml"
   - "./events-export-bucket.yaml"
   - "./ncrc-sheet-key.yaml"
-  - "./monitoring"
   - "./sciety-staging"
   - "./sciety-prod"
   - "./sciety.org-ack-maintained-dns-records.yaml"
