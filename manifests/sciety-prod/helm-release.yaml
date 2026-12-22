@@ -72,7 +72,7 @@ spec:
     hostname: sciety.org
     images:
       frontend:
-        tag: 731c30011589baf993cf8db1d8d04703c24e0a55
+        tag: f792c179375239d4cab969f51622fcf4c295dcc3
     allowSiteCrawlers: "true"
     fathomSiteId: DBULFPXG
   postRenderers:
